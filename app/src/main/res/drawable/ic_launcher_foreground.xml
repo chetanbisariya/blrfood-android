@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <group
+        android:scaleX="1.1"
+        android:scaleY="1.1"
+        android:translateX="-5.4"
+        android:translateY="-5.4">
+        <!-- Bowl silhouette -->
+        <path
+            android:fillColor="#FFFFFF"
+            android:pathData="M30,52 C30,68 41,77 54,77 C67,77 78,68 78,52 Z" />
+        <!-- Bowl rim -->
+        <path
+            android:fillColor="#FEF3C7"
+            android:pathData="M27,48 L81,48 C82.5,48 83,52 80,52 L28,52 C25,52 25.5,48 27,48 Z" />
+        <!-- Base -->
+        <path
+            android:fillColor="#FEF3C7"
+            android:pathData="M44,77 L64,77 L66,81 L42,81 Z" />
+        <!-- Steam swirls -->
+        <path
+            android:fillColor="#FDE68A"
+            android:pathData="M42,43 C40,39 44,35 42,30 C44,30 46,34 44,38 C43,40 44,42 42,43 Z" />
+        <path
+            android:fillColor="#FDE68A"
+            android:pathData="M54,42 C52,37 56,33 54,27 C56,27 58,32 56,37 C55,39 56,41 54,42 Z" />
+        <path
+            android:fillColor="#FDE68A"
+            android:pathData="M66,43 C64,39 68,35 66,30 C68,30 70,34 68,38 C67,40 68,42 66,43 Z" />
+    </group>
+</vector>
